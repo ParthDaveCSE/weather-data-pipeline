@@ -1,5 +1,24 @@
+# Virtual environment
 venv/
+.venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Logs
 logs/
+
+# Database
 *.db
+
+# Data (very important)
+data/raw/
 data/processed/
+
+# IDE files
+.idea/
+.vscode/
+
+# Mac system files
+.DS_Store
